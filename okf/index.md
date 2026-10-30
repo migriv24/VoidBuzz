@@ -21,8 +21,8 @@ Documentation says `Void Buzz`; code identifiers use `voidbuzz` (lowercase).
 
 **Sibling bundles.** Void Core's ontology (rune, mantle, domain, holiday, glyph,
 dispatcher, Voidscript, reduce) is defined authoritatively in the Void Core bundle
-at `C:\Users\migri\Documents\Projects\VoidCore\okf`; Void Maiz's projection concepts
-live at `C:\Users\migri\Documents\Projects\VoidMaiz\okf`. Cross-bundle references in
+at `..\VoidCore\okf`; Void Maiz's projection concepts
+live at `..\VoidMaiz\okf`. Cross-bundle references in
 this bundle are written as `VoidCore:/concepts/mantle.md` (plain-text convention —
 OKF links are bundle-root-relative, so foreign bundles cannot be linked directly).
 
