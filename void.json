@@ -1,0 +1,18 @@
+{
+  "manifest": "void/0.1",
+  "name": "voidbuzz",
+  "display_name": "Void Buzz",
+  "kind": "runtime",
+  "version": "0.0.1",
+  "version_sources": [],
+  "license": "MIT",
+  "repository": "https://github.com/migriv24/VoidBuzz",
+  "description": "The family's spatial project: devices, drones and energy in a physical world. Today its only code is locate (voidbuzz/locate.hpp), where everything stands relative to me from noisy pairwise signals, built 2026-12-20 for Void Hormiga's plaza.",
+  "status": "alpha",
+  "status_note": "Mostly design (okf/index.md). locate/ builds and is tested (locate/tests/locate_test.cpp); the Hive simulation is planned. No release tag: a requirer gets the default branch.",
+  "kind_note": "A library with no user-facing install today, hence `runtime` (the schema has no `library` kind), as Void Hammer does: locate, C++20, no dependencies, which Void Hormiga links optionally. It becomes an application when the Hive is built, and this field changes then.",
+  "requires": [],
+  "_requires_note": "locate depends on nothing but the C++ standard library. The Hive's planned edges (Void Core, Void Maiz) are added when that code exists.",
+  "vendors": [],
+  "interacts_with": []
+}

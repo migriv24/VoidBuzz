@@ -10,8 +10,8 @@ A Hive (mains-powered brain) dispatches Buzzes (mobile drone agents) to keep Flo
 (stationary battery/solar IoT devices) alive — energy is the first-class citizen,
 and the physical world is just a holiday that validates the state.
 
-This is the **dev** bundle. Nothing is built yet: **every concept in this bundle is
-`status:planned`**, per the honesty convention inherited from the Void Core bundle
+This is the **dev** bundle. Little is built yet: **every concept in this bundle is
+`status:planned`** except [Locate](/concepts/locate.md), the first code (2026-12-20), per the honesty convention inherited from the Void Core bundle
 (a concept may not claim `status:current` without a `resource:` link to code that
 backs it). The project charter this bundle derives from is
 [`MESSAGE_FOR_VOIDBUZZ.md`](../MESSAGE_FOR_VOIDBUZZ.md) at the project root.
@@ -35,6 +35,7 @@ OKF links are bundle-root-relative, so foreign bundles cannot be linked directly
 * [Constructed Domain](/concepts/constructed-domain.md) - domain as config pointer; the voxel grid lives in `holiday:spatial`
 * [Pending Undo](/concepts/pending-undo.md) - eventually consistent undo for slow physical actions
 * [Motive](/concepts/motive.md) - behavior as graph rewrite rules in the `reduce` layer (the secret sauce)
+* [Locate](/concepts/locate.md) - where things are relative to me, from noisy signals: the first code (C++, `locate/`), built 2026-12-20 for Void Hormiga's Plaza
 
 # Planned work
 
@@ -70,3 +71,8 @@ under an **Assumptions** heading.
    [Academic foundations](/references/academic-foundations.md).
 5. **Directory naming:** the project directory is `Void Buzz` (with a space);
    the Python package will be `voidbuzz`. Paths in scripts must quote the space.
+6. **Native libraries are C++.** Assumption 1 is about the Hive simulation. A
+   library that runs inside other Void applications (today [Locate](/concepts/locate.md),
+   linked by Void Hormiga on phones and desktops) is C++20 with no dependencies,
+   built by CMake from the repository root or added by a host with
+   `add_subdirectory(locate)`. (2026-12-20)
